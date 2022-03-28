@@ -1,8 +1,16 @@
 Welcome to the yahpo_gym wiki!
 
 
-- Possible extensions (Benchmark Problems)
+Possible extensions (Benchmark Problems)
+
+NAS
   - [ ] https://github.com/MITAutoML/accelerating_nas
-  - [ ] https://arxiv.org/pdf/2110.13100.pdf
-  - [ ] https://github.com/MLBazaar/piex
   - [ ] NasBench 101 and 201
+  - [ ] https://arxiv.org/pdf/2110.13100.pdf
+
+
+ML Pipelines
+  - [ ] https://github.com/MLBazaar/piex
+
+Classical HPO
+- [ ] https://www.kaggle.com/datasets/mi2datalab/mementoml
